@@ -30,7 +30,7 @@ Berikut adalah pemodelan interaksi antara aktor (Petugas Perpustakaan) dengan se
 ## 🔄 3. Flowchart
 Berikut adalah diagram alir (Flowchart) yang menggambarkan logika jalannya program dari mulai hingga selesai:
 
-![Flowchart Aplikasi](flowchart.png)
+![Flowchart Aplikasi](Penjelasan_Flowchart_Sistem_Perpustakaan_Digital.docx)
 
 *(Catatan: File gambar Flowchart `.png/.jpg` belum terlihat di daftar upload Anda, baru ada file penjelasan teksnya. Jika sudah diunggah gambarnya, ganti `flowchart.png` di atas sesuai nama filenya).*
 
