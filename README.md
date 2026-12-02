@@ -21,9 +21,7 @@ Konsentrasi Keahlian Rekayasa Perangkat Lunak (Fase E PPLG) — SMKN 21 Jakarta 
 ## 🧩 2. Use Case Diagram
 Berikut adalah pemodelan interaksi antara aktor (Petugas Perpustakaan) dengan seluruh fitur di dalam sistem:
 
-![Use Case Diagram](Diagram Tanpa Judul-Salinan dari Halaman-1.drawio.png)
-
-*(Catatan: File gambar Use Case Diagram belum terlihat di daftar upload Anda. Jika sudah diunggah, ganti `use-case-diagram.png` di atas sesuai nama filenya).*
+![Use Case Diagram](Diagram.Tanpa.Judul-Salinan.dari.Halaman-1.drawio.png)
 
 ---
 
