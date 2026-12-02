@@ -21,7 +21,7 @@ Konsentrasi Keahlian Rekayasa Perangkat Lunak (Fase E PPLG) — SMKN 21 Jakarta 
 ## 🧩 2. Use Case Diagram
 Berikut adalah pemodelan interaksi antara aktor (Petugas Perpustakaan) dengan seluruh fitur di dalam sistem:
 
-![Use Case Diagram](use-case-diagram.png)
+![Use Case Diagram](Diagram Tanpa Judul-Salinan dari Halaman-1.drawio.png)
 
 *(Catatan: File gambar Use Case Diagram belum terlihat di daftar upload Anda. Jika sudah diunggah, ganti `use-case-diagram.png` di atas sesuai nama filenya).*
 
@@ -63,10 +63,9 @@ Berikut adalah desain antarmuka (*mockup*) berbasis *console/terminal* yang tela
 1. Pastikan **Python 3** sudah terinstal di komputer Anda (cek dengan perintah `python --version` atau `python3 --version` di terminal).
 2. Unduh (*download*) atau *clone* seluruh file dari repository ini ke komputer Anda.
 3. Buka **Terminal / Command Prompt (CMD)** dan arahkan ke direktori tempat file `.py` disimpan.
-4. Jalankan perintah berikut (sesuaikan `perpustakaan_mini.py` dengan nama file Python Anda):
+4. Jalankan perintah berikut (sesuaikan `perpus.py` dengan nama file Python Anda):
    ```bash
-   python perpustakaan_mini.py# 📚 Aplikasi Perpustakaan Mini (Console)
-
+  
 **Projek Asesmen Sumatif Akhir Semester (ASAS) Ganjil**  
 Konsentrasi Keahlian Rekayasa Perangkat Lunak (Fase E PPLG) — SMKN 21 Jakarta Pusat
 
